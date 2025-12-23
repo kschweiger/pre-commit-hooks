@@ -1,0 +1,9 @@
+- id: comment-keywords
+  name: Check for forbidden comments
+  description: Checks for comments starting with specific strings (default DONOTCOMMIT)
+  entry: comment-keywords
+  language: python
+  types: [text]
+  # By default, we let the script handle extensions, but we can filter here too.
+  # The script currently supports:
+  files: \.(py|js|ts|rs|c|cpp|h|hpp)$

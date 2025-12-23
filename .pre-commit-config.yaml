@@ -1,0 +1,11 @@
+repos:
+  - repo: local
+    hooks:
+      - id: comment-keywords
+        name: Check for forbidden comments (Local)
+        entry: uv run comment-keywords
+        language: system
+        types: [text]
+        files: \.(py|js|ts|rs|c|cpp|h|hpp)$
+        # Example of how to override the search term:
+        # args: [--search,pr "FIXME", --search, "DONOTCOMMIT"]
